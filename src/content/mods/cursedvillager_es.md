@@ -8,6 +8,7 @@ versions:
   - "1.21"
   - "1.21.1"
 status: "Release"
+link: "https://www.curseforge.com/minecraft/mc-mods/cursed-villager"
 lang: "es"
 ---
 
