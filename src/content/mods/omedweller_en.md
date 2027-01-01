@@ -1,17 +1,11 @@
 ---
 title: "Omedweller"
-author: "Wipodev"
-image: "/img/mods/omedweller.jpg"
-description: “A loyal companion with a dark side. Forget to feed him, and his monstrous form will awaken.”
+image: "/img/mods/omedweller.webp"
+description: "A loyal companion with a dark side. Forget to feed him, and his monstrous form will awaken."
 versions:
   - "1.19.2"
 status: "Release"
-model: "/models/omedweller.glb"
 link: "https://www.curseforge.com/minecraft/mc-mods/omedweller"
-gallery:
-  - "/img/mods/omedweller.jpg"
-  - "/img/mods/omedweller.jpg"
-featured: true
 lang: "en"
 ---
 
@@ -77,10 +71,10 @@ Inspired by content creator **Omenaso**, this mod blends companionship and horro
 
 ## 📸 Gallery
 
-![Omedweller awakening at night](/img/mods/omedweller_gallery1.jpeg)
+![Omedweller awakening at night](/img/mods/omedweller_gallery1.webp)
 _“When hunger takes over, the Omedweller rises.”_
 
-![Omebuddy protecting the player](/img/mods/omedweller_gallery2.jpeg)
+![Omebuddy protecting the player](/img/mods/omedweller_gallery2.webp)
 _“Loyal to the end… if you keep him well fed.”_
 
 ---

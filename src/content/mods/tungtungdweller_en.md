@@ -1,17 +1,11 @@
 ---
 title: "Tung Tung Dweller"
-author: "Wipodev"
-image: "/img/mods/tungtungdweller.jpg"
-description: “An entity that lurks in the dark and feeds on fear. If you ever see it… it’s already too late.”
+image: "/img/mods/tungtungdweller.webp"
+description: "An entity that lurks in the dark and feeds on fear. If you ever see it… it’s already too late."
 versions:
   - "1.19.2"
 status: "Release"
-model: "/models/tungtungdweller.glb"
 link: "https://www.curseforge.com/minecraft/mc-mods/tungtungdweller"
-gallery:
-  - "/img/mods/tungtungdweller.jpg"
-  - "/img/modstungtungdweller.jpg"
-featured: true
 lang: "en"
 ---
 
@@ -71,10 +65,10 @@ Its haunting metallic “Tung Tung” sound marks the end of silence — a blend
 
 ## 📸 Gallery
 
-![Tung Tung Dweller lurking in the dark](/img/mods/tungtungdweller_gallery1.jpeg)
+![Tung Tung Dweller lurking in the dark](/img/mods/tungtungdweller_gallery1.webp)
 _“The sound begins before you even see it.”_
 
-![Daytime variant Tung Tung Sahur](/img/mods/tungtungdweller_gallery2.png)
+![Daytime variant Tung Tung Sahur](/img/mods/tungtungdweller_gallery2.webp)
 _“By day, only the echo remains.”_
 
 ---
@@ -82,7 +76,7 @@ _“By day, only the echo remains.”_
 ## 🗒️ Notes
 
 <div class="note warning" role="alert">
-<p>⚠️ This mod focuses on **atmospheric and psychological horror**, not jump scares.</p>
+<p>⚠️ This mod focuses on <strong>atmospheric and psychological horror</strong>, not jump scares.</p>
 <p>Upcoming updates will expand sound variety, add new visual effects, and enhance ambient behavior.</p>
 </div>
 

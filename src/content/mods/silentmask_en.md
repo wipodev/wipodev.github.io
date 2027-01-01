@@ -1,17 +1,11 @@
 ---
 title: "Silent Mask"
-author: "Wipodev"
-image: "/img/mods/silentmask.jpg"
-description: “A mask that makes you invisible to monsters. Silence, tension, and pure stealth.”
+image: "/img/mods/silentmask.webp"
+description: "A mask that makes you invisible to monsters. Silence, tension, and pure stealth."
 versions:
   - "1.19.2"
 status: "Release"
-model: "/models/silentmask.glb"
 link: "https://www.curseforge.com/minecraft/mc-mods/silent-mask"
-gallery:
-  - "/img/mods/silentmask.jpg"
-  - "/img/mods/silentmask.jpg"
-featured: false
 lang: "en"
 ---
 
@@ -75,10 +69,10 @@ To craft it in Survival Mode, use this shaped recipe:
 
 ## 📸 Gallery
 
-![Player wearing the Silent Mask](/img/mods/silentmask_gallery1.png)
+![Player wearing the Silent Mask](/img/mods/silentmask_gallery1.webp)
 _“Walk among them… unseen.”_
 
-![First-person view with mask overlay](/img/mods/silentmask_gallery2.png)
+![First-person view with mask overlay](/img/mods/silentmask_gallery2.webp)
 _“Total immersion: darkness, tension, and silence.”_
 
 ---

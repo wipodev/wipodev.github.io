@@ -1,40 +1,18 @@
-# Portafolio Personal
+# wipodev.com
 
-Este proyecto utiliza [Astro](https://astro.build/) para generar un sitio estático con el que presento mis mods y otros trabajos de programación.
-
-## Instalación
+Portafolio de mods de Minecraft y apps, en español e inglés. Hecho con [Preact](https://preactjs.com/) y [Vite](https://vite.dev/).
 
 ```bash
 npm install
+npm run dev       # desarrollo
+npm run build     # genera dist/ con un HTML por página
+npm run preview   # prueba dist/
+npm run deploy    # compila y publica en la rama gh-pages
 ```
 
-### Desarrollo
+## Editar el contenido
 
-```bash
-npm run dev
-```
-
-### Construcción y vista previa
-
-```bash
-npm run build
-npm run preview
-```
-
-## Traducciones
-
-Este proyecto utiliza [astro-i18next](https://github.com/yassinedoghri/astro-i18next) para gestionar los textos en distintos idiomas. Los archivos de traducción se encuentran en el directorio `locales` y cada idioma está representado por un archivo JSON (por ejemplo `es.json` o `en.json`).
-
-Para añadir un nuevo idioma:
-
-1. Crea un archivo `locales/<codigo>.json` con las cadenas traducidas.
-2. Añade el código del idioma al arreglo `supportedLocales` en `astro.config.mjs`.
-
-Dentro de los componentes se debe importar el hook de esta manera y llamarlo con `await` para obtener las funciones de traducción:
-
-```js
-import useTranslation from "astro-i18next";
-
-const { t } = await useTranslation();
-```
-
+- **Textos y enlaces de contacto:** `src/data/ui.js`
+- **Apps:** `src/data/apps.js` (admite `image` y `link`)
+- **Mods:** crea `src/content/mods/<id>_es.md` y `<id>_en.md` (guía en `plantilla_mod.md`), pon las imágenes en `public/img/mods/` y añade el id en `src/data/mods.js`
+- **Diseño:** `src/style.css`

@@ -1,17 +1,11 @@
 ---
 title: "Tung Tung Dweller"
-author: "Wipodev"
-image: "/img/mods/tungtungdweller.jpg"
-description: “Una entidad que acecha en la oscuridad y se alimenta del miedo. Si lo llegas a ver… ya es demasiado tarde.”
+image: "/img/mods/tungtungdweller.webp"
+description: "Una entidad que acecha en la oscuridad y se alimenta del miedo. Si lo llegas a ver… ya es demasiado tarde."
 versions:
   - "1.19.2"
 status: "Release"
-model: "/models/tungtungdweller.glb"
 link: "https://www.curseforge.com/minecraft/mc-mods/tungtungdweller"
-gallery:
-  - "/img/mods/tungtungdweller.jpg"
-  - "/img/modstungtungdweller.jpg"
-featured: true
 lang: "es"
 ---
 
@@ -71,10 +65,10 @@ Su sonido metálico y repetitivo anuncia el fin de la calma: una mezcla entre ho
 
 ## 📸 Galería
 
-![Tung Tung Dweller en la oscuridad](/img/mods/tungtungdweller_gallery1.jpeg)
+![Tung Tung Dweller en la oscuridad](/img/mods/tungtungdweller_gallery1.webp)
 _“Suena en la noche… antes de que puedas reaccionar.”_
 
-![Versión diurna Tung Tung Sahur](/img/mods/tungtungdweller_gallery2.png)
+![Versión diurna Tung Tung Sahur](/img/mods/tungtungdweller_gallery2.webp)
 _“De día, solo queda el eco.”_
 
 ---
@@ -82,7 +76,7 @@ _“De día, solo queda el eco.”_
 ## 🗒️ Notas
 
 <div class="note warning" role="alert">
-<p>⚠️ Este mod busca recrear un **terror ambiental y psicológico**, sin depender de jumpscares.</p>
+<p>⚠️ Este mod busca recrear un <strong>terror ambiental y psicológico</strong>, sin depender de jumpscares.</p>
 <p>Próximas actualizaciones incluirán variaciones sonoras, apariciones dinámicas y soporte para nuevos biomas.</p>
 </div>
 

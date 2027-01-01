@@ -1,19 +1,13 @@
 ---
 title: "Player Clone"
-author: "Wipodev"
-image: "/img/mods/playerclone.jpg"
-description: “Crea clones de jugadores y enfréntalos en combates épicos. Pelea contra ti mismo.”
+image: "/img/mods/playerclone.webp"
+description: "Crea clones de jugadores y enfréntalos en combates épicos. Pelea contra ti mismo."
 versions:
   - "1.19.2"
   - "1.20.1"
   - "1.21"
 status: "Stable"
-model: "/models/playerclone.glb"
 link: "https://www.curseforge.com/minecraft/mc-mods/player-clone"
-gallery:
-  - "/img/mods/playerclone.jpg"
-  - "/img/mods/playerclone.jpg"
-featured: true
 lang: "es"
 ---
 
@@ -73,10 +67,10 @@ Perfecto para arenas PvP personalizadas, pruebas de estrategias o simplemente pa
 
 ## 📸 Galería
 
-![Player Clone Battle Arena](/img/mods/playerclone_gallery1.png)
+![Player Clone Battle Arena](/img/mods/playerclone_gallery1.webp)
 _“Tu ejército está listo para la batalla.”_
 
-![Multiple clones fighting](/img/mods/playerclone.jpg)
+![Multiple clones fighting](/img/mods/playerclone.webp)
 _“Cuando todos son tú… nadie está a salvo.”_
 
 ---
