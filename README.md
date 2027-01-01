@@ -13,6 +13,6 @@ npm run deploy    # compila y publica en la rama gh-pages
 ## Editar el contenido
 
 - **Textos y enlaces de contacto:** `src/data/ui.js`
-- **Apps:** `src/data/apps.js` (admite `image` y `link`)
+- **Apps:** `src/data/apps.js` (imágenes en `public/img/apps/`, proporción 8:5)
 - **Mods:** crea `src/content/mods/<id>_es.md` y `<id>_en.md` (guía en `plantilla_mod.md`), pon las imágenes en `public/img/mods/` y añade el id en `src/data/mods.js`
 - **Diseño:** `src/style.css`

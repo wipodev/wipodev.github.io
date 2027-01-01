@@ -1,40 +1,27 @@
-// Para agregar una app: copia un bloque. "image" (captura) y "link" son opcionales;
-// sin captura se muestra el dibujo indicado en "art".
+// Para agregar una app: copia un bloque y pon su imagen (proporción 8:5) en public/img/apps/.
 export const apps = [
   {
-    art: "voice",
-    stack: ["Python"],
-    es: {
-      title: "Asistente de voz",
-      text: "Asistente de escritorio con reconocimiento de voz, comandos personalizados y respuestas habladas.",
-    },
-    en: {
-      title: "Voice assistant",
-      text: "Desktop assistant with voice recognition, custom commands and spoken responses.",
-    },
+    title: "3D Tuber",
+    image: "/img/apps/3dtuber.webp",
+    link: "https://3dtuber.wipodev.com",
+    platform: { es: "App para Windows", en: "Windows app" },
+    es: "Usa lentes de Snapchat en tus directos. Controla la cámara y los efectos en una ventana y captura la otra con OBS o Streamlabs.",
+    en: "Use Snapchat lenses in your streams. Control the camera and effects in one window and capture the other with OBS or Streamlabs.",
   },
   {
-    art: "panel",
-    stack: ["PHP", "JavaScript"],
-    es: {
-      title: "Panel de control",
-      text: "Interfaz administrativa con autenticación, control de usuarios y estadísticas dinámicas.",
-    },
-    en: {
-      title: "Control panel",
-      text: "Admin interface with authentication, user management and dynamic statistics.",
-    },
+    title: "XuperDown",
+    image: "/img/apps/xuperdown.webp",
+    link: "https://xuperdown.com",
+    platform: { es: "Web", en: "Web" },
+    es: "Convierte un archivo de Google Drive o un enlace en un código de 6 dígitos, fácil de abrir en Android TV o en la web.",
+    en: "Turns a Google Drive file or a link into a 6-digit code that is easy to open on Android TV or the web.",
   },
   {
-    art: "loans",
-    stack: ["Python"],
-    es: {
-      title: "Gestor de préstamos",
-      text: "Organiza y lleva el control de préstamos personales, con notificaciones y base de datos local.",
-    },
-    en: {
-      title: "Loan manager",
-      text: "Keeps track of personal loans, with notifications and a local database.",
-    },
+    title: "DownHub",
+    image: "/img/apps/downhub.webp",
+    link: "https://github.com/wipodev/downhub/releases",
+    platform: { es: "Extensión de Chrome + Windows", en: "Chrome extension + Windows" },
+    es: "Añade un botón de descarga a los videos de YouTube, Kick y Twitch, con progreso y cancelación en un clic.",
+    en: "Adds a download button to YouTube, Kick and Twitch videos, with progress and one-click cancel.",
   },
 ];

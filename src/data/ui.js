@@ -26,7 +26,6 @@ export const ui = {
     apps: {
       title: "También hago apps",
       text: "Herramientas de escritorio y web que he programado.",
-      note: "Dibujos ilustrativos, no capturas.",
       open: "Ver app",
     },
     contact: {
@@ -62,7 +61,6 @@ export const ui = {
     apps: {
       title: "I build apps too",
       text: "Desktop and web tools I have programmed.",
-      note: "Illustrations, not screenshots.",
       open: "View app",
     },
     contact: {

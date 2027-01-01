@@ -87,10 +87,10 @@ body:has(.contact.first) .logo img { background: #fff; }
 .apps { background: #4036a6; }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 28px; margin-top: 40px; }
 .trio article { display: flex; flex-direction: column; gap: 10px; }
-.trio svg, .trio img { width: 100%; aspect-ratio: 8/5; object-fit: cover; margin-bottom: 10px; }
+.trio img { height: auto; width: 100%; aspect-ratio: 8/5; object-fit: cover; margin-bottom: 10px; }
 .trio h2, .trio h3 { font-size: 26px; }
-.trio small { font-size: 15px; font-weight: 600; }
-.note { margin-top: 32px; font-size: 14px; color: #dad6ff; }
+.trio small { font-size: 15px; font-weight: 600; margin-top: auto; }
+.trio .btn { align-self: flex-start; margin-top: 8px; }
 
 /* Contacto */
 .contact { background: #ffc83d; color: #17130f; display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; align-items: center; }

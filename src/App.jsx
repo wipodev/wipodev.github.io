@@ -3,7 +3,6 @@ import { mods } from "./data/mods.js";
 import { apps } from "./data/apps.js";
 import { links, ui } from "./data/ui.js";
 import { href, parse } from "./routes.js";
-import { Art } from "./Art.jsx";
 
 export function App({ path }) {
   const { lang, page, id, rest } = parse(path);
@@ -146,15 +145,14 @@ function Apps({ t, lang, full }) {
       <div class="trio">
         {apps.map((a) => (
           <article>
-            {a.image ? <img src={a.image} alt={a[lang].title} loading="lazy" /> : <Art name={a.art} />}
-            <H2>{a[lang].title}</H2>
-            <p>{a[lang].text}</p>
-            <small>{a.stack.join(" + ")}</small>
-            {a.link && <a href={a.link}>{t.apps.open}</a>}
+            <img src={a.image} alt="" loading="lazy" width="800" height="500" />
+            <H2>{a.title}</H2>
+            <p>{a[lang]}</p>
+            <small>{a.platform[lang]}</small>
+            <a class="btn" href={a.link} target="_blank" rel="noopener" aria-label={`${t.apps.open}: ${a.title}`}>{t.apps.open}</a>
           </article>
         ))}
       </div>
-      {apps.some((a) => !a.image) && <p class="note">{t.apps.note}</p>}
     </section>
   );
 }
