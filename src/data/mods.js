@@ -7,6 +7,7 @@ const looks = [
   { id: "playerclone", color: "#0b7570", cover: "playerclone", focus: "36% 30%" },
   { id: "silentmask", color: "#7d4214", cover: "silentmask_gallery1", focus: "42% 40%", light: 1.9 },
   { id: "tungtungdweller", color: "#2c4796", cover: "tungtungdweller_gallery2", focus: "56% 30%" },
+  { id: "cursedvillager", color: "#4a6a1c", cover: "cursedvillager_gallery1", focus: "52% 30%" },
 ];
 
 const load = (lang) =>

@@ -59,7 +59,7 @@ function Hero({ t, lang, list }) {
 
   useEffect(() => {
     setReady(true);
-    // Teclas 1-4, como en el juego.
+    // Teclas 1, 2, 3..., como en el juego.
     const key = (e) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (list[e.key - 1]) setOn(e.key - 1);
@@ -180,7 +180,7 @@ function Contact({ t, full }) {
 }
 
 function Mod({ t, lang, list, mod }) {
-  const needs = mod.html.includes("Geckolib") ? "Forge + Geckolib" : "Forge";
+  const needs = /geckolib/i.test(mod.html) ? "Forge + Geckolib" : "Forge";
   return (
     <article class="mod" style={{ "--c": mod.color }}>
       <header class="cover">
@@ -198,13 +198,13 @@ function Mod({ t, lang, list, mod }) {
             <div><dt>{t.mod.loader}</dt><dd>{needs}</dd></div>
             <div><dt>{t.mod.status}</dt><dd>{mod.status}</dd></div>
           </dl>
-          <a class="btn" href={mod.link} target="_blank" rel="noopener">{t.mod.get}</a>
+          {mod.link && <a class="btn" href={mod.link} target="_blank" rel="noopener">{t.mod.get}</a>}
         </aside>
         <div class="prose" dangerouslySetInnerHTML={{ __html: mod.html }} />
       </div>
       <section class="band more">
         <h2>{t.mod.more}</h2>
-        <div class="cards three">
+        <div class="cards others">
           {list.filter((m) => m !== mod).map((m) => <Card mod={m} lang={lang} />)}
         </div>
       </section>
